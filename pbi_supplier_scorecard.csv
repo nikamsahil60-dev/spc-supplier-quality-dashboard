@@ -1,0 +1,6 @@
+supplier,total_inspected,defective_units,first_pass_yield_pct,defect_ppm,cp,cpk,status
+SUP-04 BavariaMech,1009,67,93.36,66402.0,0.9,0.5,Action Required
+SUP-03 RheinMetal,984,5,99.49,5081.0,1.11,1.1,Action Required
+SUP-02 NordOptik,994,5,99.5,5030.0,1.08,1.07,Action Required
+SUP-01 PrecisionTech,1283,3,99.77,2338.0,1.1,1.1,Action Required
+SUP-05 SaxonyFab,730,1,99.86,1370.0,1.07,1.05,Action Required
